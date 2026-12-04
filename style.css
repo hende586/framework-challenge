@@ -1,0 +1,110 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf0;
+    color: #292521;
+}
+
+.navbar {
+    background-color: #292521;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #f4c542;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover {
+    color: #f4c542;
+}
+
+.hero {
+    background-size: cover;
+    background-position: center;
+    color: #000000;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px;
+}
+
+.btn-primary {
+    background-color: #b83227;
+    border-color: #b83227;
+}
+
+.btn-primary:hover {
+    background-color: #8f241c;
+    border-color: #8f241c;
+}
+
+h2 {
+    color: #b83227;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 3px 8px #000000;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.price {
+    color: #b83227;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.about {
+    background-color: #292521;
+    color: white;
+    padding: 50px 20px;
+}
+
+.about h2 {
+    color: #f4c542;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #292521;
+    color: white;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 100px 20px;
+    }
+}
